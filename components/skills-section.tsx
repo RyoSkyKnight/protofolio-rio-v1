@@ -68,37 +68,31 @@ const skillCategories = [
   {
     title: "Frontend",
     icon: GlobeIcon,
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Vue.js", "Angular"],
+    skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Vue.js", "Livewire", "JavaScript", "Intertia.js"],
     color: "bg-blue-500",
   },
   {
     title: "Backend",
     icon: ServerIcon,
-    skills: ["Node.js", "Express", "Python", "Django", "PHP", "Laravel"],
+    skills: ["JavaScript", "TypeScript", "Flask", "PHP", "Laravel", "Python"],
     color: "bg-green-500",
   },
   {
     title: "Database",
     icon: DatabaseIcon,
-    skills: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "Supabase", "Firebase"],
+    skills: ["PostgreSQL", "MongoDB", "MySQL"],
     color: "bg-purple-500",
-  },
-  {
-    title: "Mobile",
-    icon: SmartphoneIcon,
-    skills: ["React Native", "Flutter", "Ionic", "PWA"],
-    color: "bg-orange-500",
   },
   {
     title: "DevOps",
     icon: CloudIcon,
-    skills: ["Docker", "AWS", "Vercel", "Netlify", "GitHub Actions"],
+    skills: ["Docker", "CapRover", "Vercel", "Coolify"],
     color: "bg-cyan-500",
   },
   {
     title: "Tools",
     icon: Code2Icon,
-    skills: ["Git", "VS Code", "Figma", "Postman", "Jest", "Cypress"],
+    skills: ["Git", "VS Code", "Figma", "Postman", "Insomnia", "Metabase Tools"],
     color: "bg-pink-500",
   },
 ]
@@ -201,41 +195,82 @@ export function SkillsSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {skillCategories.map((category, index) => (
-            <Card
-              key={category.title}
-              className="group animate-float-gentle hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-500 hover:-translate-y-3 border border-purple-400/30 bg-gradient-to-br from-slate-800/60 via-purple-900/40 to-blue-900/50 backdrop-blur-lg hover:from-slate-700/70 hover:via-purple-800/50 hover:to-blue-800/60 hover:border-purple-300/50 relative overflow-hidden"
-              style={{ animationDelay: `${index * 100}ms` }}
-            >
-              <CardContent className="p-6 relative">
-                <div className="relative z-10">
-                  <div className="flex items-center mb-4">
-                    <div
-                      className={`p-3 rounded-lg ${category.color} text-white mr-4 shadow-lg shadow-purple-500/20 group-hover:shadow-purple-400/30 transition-shadow duration-300`}
-                    >
-                      <category.icon />
-                    </div>
-                    <h3 className="text-xl font-semibold text-white group-hover:text-purple-100 transition-colors duration-300">
-                      {category.title}
-                    </h3>
-                  </div>
-
-                  <div className="flex flex-wrap gap-2">
-                    {category.skills.map((skill) => (
-                      <Badge
-                        key={skill}
-                        variant="secondary"
-                        className="bg-slate-800/90 text-white border-purple-400/40 hover:bg-gradient-to-r hover:from-purple-600 hover:to-blue-600 hover:text-white hover:border-purple-300/60 transition-all duration-300 cursor-default backdrop-blur-sm font-medium shadow-sm"
+        <div className="flex flex-col gap-6">
+          {/* First row - 3 cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {skillCategories.slice(0, 3).map((category, index) => (
+              <Card
+                key={category.title}
+                className="group animate-float-gentle hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-500 hover:-translate-y-3 border border-purple-400/30 bg-gradient-to-br from-slate-800/60 via-purple-900/40 to-blue-900/50 backdrop-blur-lg hover:from-slate-700/70 hover:via-purple-800/50 hover:to-blue-800/60 hover:border-purple-300/50 relative overflow-hidden"
+                style={{ animationDelay: `${index * 100}ms` }}
+              >
+                <CardContent className="p-6 relative">
+                  <div className="relative z-10">
+                    <div className="flex items-center mb-4">
+                      <div
+                        className={`p-3 rounded-lg ${category.color} text-white mr-4 shadow-lg shadow-purple-500/20 group-hover:shadow-purple-400/30 transition-shadow duration-300`}
                       >
-                        {skill}
-                      </Badge>
-                    ))}
+                        <category.icon />
+                      </div>
+                      <h3 className="text-xl font-semibold text-white group-hover:text-purple-100 transition-colors duration-300">
+                        {category.title}
+                      </h3>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2">
+                      {category.skills.map((skill) => (
+                        <Badge
+                          key={skill}
+                          variant="secondary"
+                          className="bg-slate-800/90 text-white border-purple-400/40 hover:bg-gradient-to-r hover:from-purple-600 hover:to-blue-600 hover:text-white hover:border-purple-300/60 transition-all duration-300 cursor-default backdrop-blur-sm font-medium shadow-sm"
+                        >
+                          {skill}
+                        </Badge>
+                      ))}
+                    </div>
                   </div>
-                </div>
-              </CardContent>
-            </Card>
-          ))}
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          {/* Second row - 2 cards centered */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto w-full">
+            {skillCategories.slice(3, 5).map((category, index) => (
+              <Card
+                key={category.title}
+                className="group animate-float-gentle hover:shadow-2xl hover:shadow-purple-500/20 transition-all duration-500 hover:-translate-y-3 border border-purple-400/30 bg-gradient-to-br from-slate-800/60 via-purple-900/40 to-blue-900/50 backdrop-blur-lg hover:from-slate-700/70 hover:via-purple-800/50 hover:to-blue-800/60 hover:border-purple-300/50 relative overflow-hidden"
+                style={{ animationDelay: `${(index + 3) * 100}ms` }}
+              >
+                <CardContent className="p-6 relative">
+                  <div className="relative z-10">
+                    <div className="flex items-center mb-4">
+                      <div
+                        className={`p-3 rounded-lg ${category.color} text-white mr-4 shadow-lg shadow-purple-500/20 group-hover:shadow-purple-400/30 transition-shadow duration-300`}
+                      >
+                        <category.icon />
+                      </div>
+                      <h3 className="text-xl font-semibold text-white group-hover:text-purple-100 transition-colors duration-300">
+                        {category.title}
+                      </h3>
+                    </div>
+
+                    <div className="flex flex-wrap gap-2">
+                      {category.skills.map((skill) => (
+                        <Badge
+                          key={skill}
+                          variant="secondary"
+                          className="bg-slate-800/90 text-white border-purple-400/40 hover:bg-gradient-to-r hover:from-purple-600 hover:to-blue-600 hover:text-white hover:border-purple-300/60 transition-all duration-300 cursor-default backdrop-blur-sm font-medium shadow-sm"
+                        >
+                          {skill}
+                        </Badge>
+                      ))}
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
         </div>
       </div>
     </section>

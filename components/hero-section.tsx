@@ -58,7 +58,7 @@ export function HeroSection() {
               <div className="absolute top-20 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-orange-300/50 to-transparent"></div>
             </div>
           </div>
-          
+
           {/* Saturn Rings */}
           <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 animate-ring-rotation">
             {/* Outer ring */}
@@ -68,7 +68,7 @@ export function HeroSection() {
             {/* Inner ring */}
             <div className="absolute top-8 left-8 w-48 h-48 border border-yellow-500/25 rounded-full border-dotted"></div>
           </div>
-          
+
           {/* Glowing aura */}
           <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-yellow-400/10 rounded-full blur-xl animate-pulse-glow"></div>
         </div>
@@ -89,58 +89,58 @@ export function HeroSection() {
               <div className="absolute top-18 left-0 right-0 h-2 bg-gradient-to-r from-transparent via-yellow-600/30 to-transparent"></div>
             </div>
           </div>
-          
+
           {/* Small moons */}
           <div className="absolute top-8 left-8 w-2 h-2 bg-gray-300/60 rounded-full animate-float-particle"></div>
-          <div className="absolute bottom-12 right-16 w-1 h-1 bg-gray-400/50 rounded-full animate-float-particle-slow" style={{animationDelay: "1s"}}></div>
-          <div className="absolute top-20 right-8 w-1.5 h-1.5 bg-gray-200/40 rounded-full animate-float-particle-fast" style={{animationDelay: "2s"}}></div>
-          
+          <div className="absolute bottom-12 right-16 w-1 h-1 bg-gray-400/50 rounded-full animate-float-particle-slow" style={{ animationDelay: "1s" }}></div>
+          <div className="absolute top-20 right-8 w-1.5 h-1.5 bg-gray-200/40 rounded-full animate-float-particle-fast" style={{ animationDelay: "2s" }}></div>
+
           {/* Glowing aura */}
           <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-36 h-36 bg-orange-400/8 rounded-full blur-xl animate-pulse-glow"></div>
         </div>
       </div>
 
       <div className={`absolute top-0 -mt-35 left-60 animate-planet-float-slow opacity-60`}>
-      <div className="relative w-[20rem] h-[20rem]">
-        {/* Mars body */}
-        <div className="absolute inset-0 rounded-full overflow-hidden shadow-2xl ring-1 ring-orange-200/10
+        <div className="relative w-[20rem] h-[20rem]">
+          {/* Mars body */}
+          <div className="absolute inset-0 rounded-full overflow-hidden shadow-2xl ring-1 ring-orange-200/10
                         bg-gradient-to-br from-orange-500 via-orange-700 to-red-900 animate-float-gentle">
-          {/* Terminator */}
-          <div className="absolute inset-0 rounded-full bg-gradient-to-l from-black/30 via-transparent to-transparent mix-blend-multiply" />
+            {/* Terminator */}
+            <div className="absolute inset-0 rounded-full bg-gradient-to-l from-black/30 via-transparent to-transparent mix-blend-multiply" />
 
-          {/* Polar caps (subtle) */}
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-10 rounded-b-full bg-orange-100/15 blur-[2px]" />
-          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-10 rounded-t-full bg-orange-100/12 blur-[2px]" />
+            {/* Polar caps (subtle) */}
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-10 rounded-b-full bg-orange-100/15 blur-[2px]" />
+            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-10 rounded-t-full bg-orange-100/12 blur-[2px]" />
 
-          {/* Canyons / albedo features */}
-          <div className="absolute left-[18%] top-[40%] w-[60%] h-4 rounded-full bg-red-900/40 blur-[2px] -rotate-[10deg]" />
-          <div className="absolute left-[22%] top-[46%] w-[55%] h-3 rounded-full bg-red-800/35 blur-[2px] -rotate-[12deg]" />
-          <div className="absolute right-[22%] top-[30%] w-24 h-6 rounded-full bg-amber-900/35 blur-[1.5px] rotate-[15deg]" />
-          <div className="absolute right-[15%] bottom-[28%] w-28 h-5 rounded-full bg-red-950/30 blur-[1.5px] rotate-[8deg]" />
+            {/* Canyons / albedo features */}
+            <div className="absolute left-[18%] top-[40%] w-[60%] h-4 rounded-full bg-red-900/40 blur-[2px] -rotate-[10deg]" />
+            <div className="absolute left-[22%] top-[46%] w-[55%] h-3 rounded-full bg-red-800/35 blur-[2px] -rotate-[12deg]" />
+            <div className="absolute right-[22%] top-[30%] w-24 h-6 rounded-full bg-amber-900/35 blur-[1.5px] rotate-[15deg]" />
+            <div className="absolute right-[15%] bottom-[28%] w-28 h-5 rounded-full bg-red-950/30 blur-[1.5px] rotate-[8deg]" />
 
-          {/* Craters */}
-          <div className="absolute top-10 left-14 w-10 h-10 rounded-full bg-amber-700/55"
-               style={{ boxShadow: 'inset 6px 6px 0 rgba(0,0,0,0.28), inset -4px -4px 0 rgba(255,200,150,0.06)' }} />
-          <div className="absolute top-28 right-16 w-8 h-8 rounded-full bg-amber-600/55"
-               style={{ boxShadow: 'inset 5px 5px 0 rgba(0,0,0,0.25), inset -3px -3px 0 rgba(255,200,150,0.06)' }} />
-          <div className="absolute bottom-16 left-10 w-12 h-12 rounded-full bg-amber-700/50"
-               style={{ boxShadow: 'inset 7px 7px 0 rgba(0,0,0,0.25), inset -4px -4px 0 rgba(255,200,150,0.06)' }} />
+            {/* Craters */}
+            <div className="absolute top-10 left-14 w-10 h-10 rounded-full bg-amber-700/55"
+              style={{ boxShadow: 'inset 6px 6px 0 rgba(0,0,0,0.28), inset -4px -4px 0 rgba(255,200,150,0.06)' }} />
+            <div className="absolute top-28 right-16 w-8 h-8 rounded-full bg-amber-600/55"
+              style={{ boxShadow: 'inset 5px 5px 0 rgba(0,0,0,0.25), inset -3px -3px 0 rgba(255,200,150,0.06)' }} />
+            <div className="absolute bottom-16 left-10 w-12 h-12 rounded-full bg-amber-700/50"
+              style={{ boxShadow: 'inset 7px 7px 0 rgba(0,0,0,0.25), inset -4px -4px 0 rgba(255,200,150,0.06)' }} />
 
-          {/* Dust storm bands */}
-          <div className="absolute left-[-15%] top-[35%] w-[130%] h-3 rounded-full bg-orange-200/20 blur-md animate-[stormslide_20s_linear_infinite]" />
-          <div className="absolute left-[-10%] top-[55%] w-[120%] h-2 rounded-full bg-amber-100/15 blur-md animate-[stormslide_26s_linear_infinite]" />
+            {/* Dust storm bands */}
+            <div className="absolute left-[-15%] top-[35%] w-[130%] h-3 rounded-full bg-orange-200/20 blur-md animate-[stormslide_20s_linear_infinite]" />
+            <div className="absolute left-[-10%] top-[55%] w-[120%] h-2 rounded-full bg-amber-100/15 blur-md animate-[stormslide_26s_linear_infinite]" />
+          </div>
+
+          {/* Warm glow */}
+          <div className="absolute inset-0 rounded-full bg-orange-300/10 blur-2xl animate-pulse-glow" />
         </div>
 
-        {/* Warm glow */}
-        <div className="absolute inset-0 rounded-full bg-orange-300/10 blur-2xl animate-pulse-glow" />
+        {/* Dust particles */}
+        <div className="absolute -top-2 -left-3 w-1 h-1 bg-orange-100/70 rounded-full animate-float-particle" />
+        <div className="absolute -bottom-1 -right-4 w-1 h-1 bg-amber-100/60 rounded-full animate-float-particle-slow" style={{ animationDelay: "1s" }} />
+        <div className="absolute -top-5 right-6 w-1.5 h-1.5 bg-orange-50/60 rounded-full animate-float-particle-fast" style={{ animationDelay: "2s" }} />
       </div>
 
-      {/* Dust particles */}
-      <div className="absolute -top-2 -left-3 w-1 h-1 bg-orange-100/70 rounded-full animate-float-particle" />
-      <div className="absolute -bottom-1 -right-4 w-1 h-1 bg-amber-100/60 rounded-full animate-float-particle-slow" style={{ animationDelay: "1s" }} />
-      <div className="absolute -top-5 right-6 w-1.5 h-1.5 bg-orange-50/60 rounded-full animate-float-particle-fast" style={{ animationDelay: "2s" }} />
-    </div>
-  
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left column - Text content */}
         <div className="space-y-8">
@@ -161,17 +161,24 @@ export function HeroSection() {
             </p>
           </div>
 
-           {/* Floating Buttons Container with Zero Gravity Effect */}
+          {/* Floating Buttons Container with Zero Gravity Effect */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 animate-fade-in">
             {/* Main Contact Button - Central floating */}
             <div className="animate-planet-float-slow ">
               <Button
+                onClick={() =>
+                  window.open(
+                    'https://wa.me/6285704413255?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20you!',
+                    '_blank'
+                  )
+                }
                 size="lg"
-                className="relative z-10  bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-medium shadow-2xl hover:shadow-purple-500/25 transition-all duration-500 hover:scale-105 drop-shadow-[0_0_20px_rgba(168,85,247,0.3)]"
+                className="relative z-10 bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-medium shadow-2xl hover:shadow-purple-500/25 transition-all duration-500 hover:scale-105 drop-shadow-[0_0_20px_rgba(168,85,247,0.3)]"
               >
                 <MailIcon />
                 Get In Touch
               </Button>
+
               {/* Glowing aura */}
               <div className="bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg blur-xl opacity-30 animate-pulse-gentle"></div>
             </div>
@@ -179,6 +186,7 @@ export function HeroSection() {
             {/* GitHub Button - Floating top right */}
             <div className="animate-planet-float-medium">
               <Button
+                onClick={() => window.open('https://github.com/RyoSkyKnight', '_blank')}
                 variant="outline"
                 size="lg"
                 className="border-purple-400 text-purple-300 hover:bg-purple-400/20 hover:text-purple-200 bg-transparent backdrop-blur-sm shadow-lg hover:shadow-purple-400/30 transition-all duration-500 hover:scale-110 hover:rotate-3 drop-shadow-[0_0_10px_rgba(168,85,247,0.2)]"
@@ -191,6 +199,7 @@ export function HeroSection() {
             {/* LinkedIn Button - Floating bottom left */}
             <div className="animate-float-gentle-slow">
               <Button
+                onClick={() => window.open('https://www.linkedin.com/in/satrio-wicaksono-60b14a335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app', '_blank')}
                 variant="outline"
                 size="lg"
                 className="border-blue-400 text-blue-300 hover:bg-blue-400/20 hover:text-blue-200 bg-transparent backdrop-blur-sm shadow-lg hover:shadow-blue-400/30 transition-all duration-500 hover:scale-110 hover:-rotate-3 drop-shadow-[0_0_10px_rgba(6,182,212,0.2)]"
@@ -203,6 +212,7 @@ export function HeroSection() {
             {/* Instagram Button - Floating top left */}
             <div className="animate-float-gentle">
               <Button
+                onClick={() => window.open('https://www.instagram.com/rio_mario56/', '_blank')}
                 variant="outline"
                 size="lg"
                 className="border-pink-400 text-pink-300 hover:bg-pink-400/20 hover:text-pink-200 bg-transparent backdrop-blur-sm shadow-lg hover:shadow-pink-400/30 transition-all duration-500 hover:scale-110 hover:rotate-2 drop-shadow-[0_0_10px_rgba(236,72,153,0.2)]"
@@ -214,9 +224,9 @@ export function HeroSection() {
 
             {/* Floating particles around buttons */}
             <div className="absolute -top-4 left-20 w-2 h-2 bg-purple-400 rounded-full animate-float-particle opacity-60"></div>
-            <div className="absolute top-4 left-64 w-1 h-1 bg-blue-400 rounded-full animate-float-particle-slow opacity-70" style={{animationDelay: "1s"}}></div>
-            <div className="absolute top-12 -left-6 w-1.5 h-1.5 bg-violet-400 rounded-full animate-float-particle-fast opacity-50" style={{animationDelay: "3s"}}></div>
-            <div className="absolute top-24 left-50 w-1 h-1 bg-pink-400 rounded-full animate-float-particle opacity-60" style={{animationDelay: "2s"}}></div>
+            <div className="absolute top-4 left-64 w-1 h-1 bg-blue-400 rounded-full animate-float-particle-slow opacity-70" style={{ animationDelay: "1s" }}></div>
+            <div className="absolute top-12 -left-6 w-1.5 h-1.5 bg-violet-400 rounded-full animate-float-particle-fast opacity-50" style={{ animationDelay: "3s" }}></div>
+            <div className="absolute top-24 left-50 w-1 h-1 bg-pink-400 rounded-full animate-float-particle opacity-60" style={{ animationDelay: "2s" }}></div>
           </div>
 
         </div>
@@ -232,7 +242,7 @@ export function HeroSection() {
               {/* Placeholder for photo */}
               <div className="absolute inset-4 bg-gradient-to-br from-purple-800/40 to-blue-800/40 rounded-xl border border-purple-400/30 flex items-center justify-center">
                 <div className="text-center text-purple-300">
-                   <Image src={avatar} alt="Satrio Wicaksono" width={250} height={250} className="" />
+                  <Image src={avatar} alt="Satrio Wicaksono" width={250} height={250} className="" />
                 </div>
               </div>
 
@@ -245,8 +255,8 @@ export function HeroSection() {
 
             {/* Floating light particles around photo */}
             <div className="absolute -top-4 -left-4 w-2 h-2 bg-white rounded-full animate-twinkle opacity-80"></div>
-            <div className="absolute -bottom-2 -right-2 w-1 h-1 bg-purple-300 rounded-full animate-twinkle" style={{animationDelay: "1.5s"}}></div>
-            <div className="absolute top-1/3 -right-6 w-1.5 h-1.5 bg-blue-300 rounded-full animate-twinkle" style={{animationDelay: "2.5s"}}></div>
+            <div className="absolute -bottom-2 -right-2 w-1 h-1 bg-purple-300 rounded-full animate-twinkle" style={{ animationDelay: "1.5s" }}></div>
+            <div className="absolute top-1/3 -right-6 w-1.5 h-1.5 bg-blue-300 rounded-full animate-twinkle" style={{ animationDelay: "2.5s" }}></div>
           </div>
         </div>
       </div>

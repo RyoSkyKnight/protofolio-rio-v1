@@ -46,34 +46,34 @@ const SendIcon = () => (
 export function ContactSection() {
   return (
     <section className="py-20 px-4 relative">
-       <div className={`absolute top-0 -mt-15 left-1/2 -translate-x-1/2 animate-planet-float-medium  opacity-30`}>
-      <div className="relative w-[25rem] h-[25rem]">
-        {/* Sun core */}
-        <div className="absolute inset-0 rounded-full overflow-hidden shadow-[0_0_100px_rgba(255,170,0,0.25)]
+      <div className={`absolute top-0 -mt-15 left-1/2 -translate-x-1/2 animate-planet-float-medium  opacity-30`}>
+        <div className="relative w-[25rem] h-[25rem]">
+          {/* Sun core */}
+          <div className="absolute inset-0 rounded-full overflow-hidden shadow-[0_0_100px_rgba(255,170,0,0.25)]
                         bg-[radial-gradient(closest-side,rgba(255,230,150,1),rgba(255,180,0,0.95),rgba(255,100,0,0.9))]
                         ring-1 ring-yellow-200/20 animate-[sunspin_48s_linear_infinite]">
-          {/* Granulation noise (soft) */}
-          <div className="absolute inset-0 rounded-full mix-blend-overlay
+            {/* Granulation noise (soft) */}
+            <div className="absolute inset-0 rounded-full mix-blend-overlay
                           bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.12),transparent_40%),radial-gradient(circle_at_70%_60%,rgba(255,255,255,0.08),transparent_45%)]" />
 
-          {/* Bright core pulse */}
-          <div className="absolute inset-0 rounded-full bg-yellow-200/10 blur-3xl animate-[solarPulse_6s_ease-in-out_infinite]" />
+            {/* Bright core pulse */}
+            <div className="absolute inset-0 rounded-full bg-yellow-200/10 blur-3xl animate-[solarPulse_6s_ease-in-out_infinite]" />
 
-          {/* Flares / prominences */}
-          <div className="absolute -inset-2 rounded-full border-[14px] border-orange-400/20 blur-[6px] animate-[flarewiggle_9s_ease-in-out_infinite]" />
-          <div className="absolute -inset-4 rounded-full border-[12px] border-amber-400/15 blur-[10px] animate-[flarewiggle_12s_ease-in-out_infinite]" />
-          <div className="absolute -inset-6 rounded-full border-[10px] border-red-400/10 blur-[14px] animate-[flarewiggle_15s_ease-in-out_infinite]" />
+            {/* Flares / prominences */}
+            <div className="absolute -inset-2 rounded-full border-[14px] border-orange-400/20 blur-[6px] animate-[flarewiggle_9s_ease-in-out_infinite]" />
+            <div className="absolute -inset-4 rounded-full border-[12px] border-amber-400/15 blur-[10px] animate-[flarewiggle_12s_ease-in-out_infinite]" />
+            <div className="absolute -inset-6 rounded-full border-[10px] border-red-400/10 blur-[14px] animate-[flarewiggle_15s_ease-in-out_infinite]" />
+          </div>
+
+          {/* Outer glow halo */}
+          <div className="absolute inset-0 rounded-full bg-yellow-300/25 blur-[50px] animate-pulse-glow" />
         </div>
 
-        {/* Outer glow halo */}
-        <div className="absolute inset-0 rounded-full bg-yellow-300/25 blur-[50px] animate-pulse-glow" />
+        {/* Sparkles */}
+        <div className="absolute -top-3 -left-4 w-1.5 h-1.5 bg-yellow-100/80 rounded-full animate-float-particle" />
+        <div className="absolute -bottom-2 -right-5 w-1.5 h-1.5 bg-orange-100/70 rounded-full animate-float-particle-slow" style={{ animationDelay: "1s" }} />
+        <div className="absolute -top-7 right-8 w-2 h-2 bg-amber-50/80 rounded-full animate-float-particle-fast" style={{ animationDelay: "2s" }} />
       </div>
-
-      {/* Sparkles */}
-      <div className="absolute -top-3 -left-4 w-1.5 h-1.5 bg-yellow-100/80 rounded-full animate-float-particle" />
-      <div className="absolute -bottom-2 -right-5 w-1.5 h-1.5 bg-orange-100/70 rounded-full animate-float-particle-slow" style={{ animationDelay: "1s" }} />
-      <div className="absolute -top-7 right-8 w-2 h-2 bg-amber-50/80 rounded-full animate-float-particle-fast" style={{ animationDelay: "2s" }} />
-    </div>
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Let's Work Together</h2>
@@ -89,7 +89,7 @@ export function ContactSection() {
                 <MailIcon />
               </div>
               <h3 className="font-semibold mb-2 text-white">Email</h3>
-              <p className="text-purple-200">satrio@example.com</p>
+              <p className="text-purple-200">satriowicsk@gmail.com</p>
             </CardContent>
           </Card>
 
@@ -99,7 +99,7 @@ export function ContactSection() {
                 <PhoneIcon />
               </div>
               <h3 className="font-semibold mb-2 text-white">Phone</h3>
-              <p className="text-purple-200">+62 123 456 7890</p>
+              <p className="text-purple-200">+62 857 0441 3255</p>
             </CardContent>
           </Card>
 
@@ -109,19 +109,26 @@ export function ContactSection() {
                 <MapPinIcon />
               </div>
               <h3 className="font-semibold mb-2 text-white">Location</h3>
-              <p className="text-purple-200">Jakarta, Indonesia</p>
+              <p className="text-purple-200">Kediri, Indonesia</p>
             </CardContent>
           </Card>
         </div>
 
         <div className="text-center">
           <Button
+            onClick={() =>
+              window.open(
+                'https://wa.me/6285704413255?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20you!',
+                '_blank'
+              )
+            }
             size="lg"
             className="animate-pulse-glow bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-medium"
           >
             <SendIcon />
             <span className="ml-2">Start a Conversation</span>
           </Button>
+
         </div>
       </div>
     </section>
