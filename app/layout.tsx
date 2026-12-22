@@ -1,30 +1,31 @@
 import type React from "react"
-import type { Metadata } from "next"
+import type { Metadata, Viewport } from "next"
 import { Inter } from "next/font/google"
-import { Suspense } from "react"
 import "./globals.css"
+import "./animations.css"
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-})
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
+
+const description =
+  "Portfolio of Satrio Wicaksono, a full stack web developer building internal systems, billing and dashboards with Laravel, Go, Next.js, Vue and Angular."
 
 export const metadata: Metadata = {
-  title: "Satrio Wicaksono - Fullstack Web Developer",
-  description:
-    "Portfolio of Satrio Wicaksono - Passionate fullstack web developer creating innovative solutions with modern technologies",
+  title: "Satrio Wicaksono | Full Stack Web Developer",
+  description,
+  openGraph: {
+    title: "Satrio Wicaksono | Full Stack Web Developer",
+    description,
+    type: "website",
+  },
+  twitter: { card: "summary", title: "Satrio Wicaksono | Full Stack Web Developer", description },
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export const viewport: Viewport = { themeColor: "#0f0d28", colorScheme: "dark" }
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className="dark">
-      <body className={`font-sans ${inter.variable} antialiased`}>
-        <Suspense fallback={null}>{children}</Suspense>
-      </body>
+      <body className={`font-sans ${inter.variable} antialiased`}>{children}</body>
     </html>
   )
 }
