@@ -28,7 +28,7 @@ const STATUS_LABEL = { live: "In production", developing: "In development", scho
 function Thumb({ p }: { p: Project }) {
   const Glyph = (p.glyph && GLYPHS[p.glyph]) || Layers
   return (
-    <div className={`relative aspect-[16/9] overflow-hidden bg-gradient-to-br ${ACCENT[p.accent]}`}>
+    <div className={`relative aspect-[16/8] overflow-hidden bg-gradient-to-br ${ACCENT[p.accent]}`}>
       {p.image ? (
         <Image src={p.image} alt={`${p.title} screenshot`} fill unoptimized sizes="(min-width: 768px) 50vw, 100vw" className="object-cover transition duration-500 group-hover:scale-105" />
       ) : (
@@ -51,7 +51,7 @@ export function Projects() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {projects.map((p, i) => (
             <Reveal key={p.title} delay={(i % 2) * 80}>
-              <SpotlightCard className="flex h-full flex-col">
+              <SpotlightCard className="h-full" contentClassName="flex flex-col">
                 <Thumb p={p} />
                 <div className="flex flex-1 flex-col p-6">
                   <div className="mb-2 flex items-start justify-between gap-3">

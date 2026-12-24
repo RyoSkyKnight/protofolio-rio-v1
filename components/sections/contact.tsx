@@ -21,8 +21,8 @@ export function Contact() {
           {items.map(({ Icon, label, value, href }, i) => (
             <Reveal key={label} delay={(i % 2) * 70}>
               <a href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" className="block">
-                <SpotlightCard className="flex items-center gap-4 p-5">
-                  <span className="rounded-xl bg-gradient-to-br from-purple-500/30 to-blue-500/30 p-3 text-purple-100">
+                <SpotlightCard className="p-5" contentClassName="flex items-center gap-4">
+                  <span className="shrink-0 rounded-xl bg-gradient-to-br from-purple-500/30 to-blue-500/30 p-3 text-purple-100">
                     <Icon className="h-5 w-5" />
                   </span>
                   <span>

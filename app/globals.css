@@ -88,3 +88,8 @@ html {
   background-clip: text;
   color: transparent;
 }
+
+/* While the game overlay is open the page behind it is fully covered; stop painting it. */
+html.game-open body > :not([role="dialog"]) {
+  visibility: hidden;
+}

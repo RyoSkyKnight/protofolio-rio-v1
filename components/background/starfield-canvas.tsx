@@ -199,9 +199,12 @@ export function StarfieldCanvas() {
       start()
     }
     const onVisibility = () => {
-      if (document.hidden) cancelAnimationFrame(raf)
+      if (document.hidden || document.documentElement.classList.contains("game-open")) cancelAnimationFrame(raf)
       else start()
     }
+    // pause while the game overlay covers the page
+    const mo = new MutationObserver(onVisibility)
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] })
 
     build()
     start()
@@ -210,6 +213,7 @@ export function StarfieldCanvas() {
     window.addEventListener("resize", onResize)
     document.addEventListener("visibilitychange", onVisibility)
     return () => {
+      mo.disconnect()
       cancelAnimationFrame(raf)
       window.removeEventListener("scroll", onScroll)
       window.removeEventListener("pointermove", onPointer)

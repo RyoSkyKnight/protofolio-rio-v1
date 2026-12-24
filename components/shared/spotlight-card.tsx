@@ -4,7 +4,17 @@ import { useRef, type ReactNode, type MouseEvent } from "react"
 import { cn } from "@/lib/utils"
 
 /** Glass card with a soft purple spotlight that follows the cursor. */
-export function SpotlightCard({ children, className }: { children: ReactNode; className?: string }) {
+export function SpotlightCard({
+  children,
+  className,
+  contentClassName,
+}: {
+  children: ReactNode
+  /** Classes for the outer card (size, padding, overflow). */
+  className?: string
+  /** Classes for the inner wrapper that actually holds the children (flex/grid layout goes here). */
+  contentClassName?: string
+}) {
   const ref = useRef<HTMLDivElement>(null)
 
   const onMove = (e: MouseEvent<HTMLDivElement>) => {
@@ -31,7 +41,7 @@ export function SpotlightCard({ children, className }: { children: ReactNode; cl
           background: "radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(168,85,247,0.18), transparent 60%)",
         }}
       />
-      <div className="relative">{children}</div>
+      <div className={cn("relative h-full", contentClassName)}>{children}</div>
     </div>
   )
 }
