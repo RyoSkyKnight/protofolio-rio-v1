@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next"
 import { Inter } from "next/font/google"
 import "./globals.css"
 import "./animations.css"
+import { SpaceCursor } from "@/components/shared/space-cursor"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
 
@@ -25,7 +26,10 @@ export const viewport: Viewport = { themeColor: "#0f0d28", colorScheme: "dark" }
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className="dark">
-      <body className={`font-sans ${inter.variable} antialiased`}>{children}</body>
+      <body className={`font-sans ${inter.variable} antialiased`}>
+        {children}
+        <SpaceCursor />
+      </body>
     </html>
   )
 }

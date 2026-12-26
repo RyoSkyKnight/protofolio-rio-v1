@@ -1,8 +1,8 @@
 "use client"
 
-import Image from "next/image"
 import { ArrowRight, Gamepad2, Github, Linkedin, MessageCircle } from "lucide-react"
 import { Planet } from "@/components/background/planet"
+import { DraggablePlanet } from "@/components/shared/draggable-planet"
 import { TypingAnimation } from "@/components/shared/typing-animation"
 import { useGame } from "@/components/game/game-launcher"
 import { profile, socials } from "@/data/profile"
@@ -16,8 +16,8 @@ export function Hero() {
       <Planet variant="jupiter" className="-bottom-24 -left-28 opacity-25" />
       <Planet variant="mars" className="-top-28 left-56 hidden opacity-60 lg:block" />
 
-      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
-        <div className="space-y-8">
+      <div className="relative mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="min-w-0 space-y-8">
           <p className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-200">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
@@ -27,7 +27,7 @@ export function Hero() {
           </p>
 
           <div>
-            <h1 className="mb-4 min-h-[1.2em] text-5xl font-bold md:text-7xl">
+            <h1 className="mb-4 h-[1.2em] whitespace-nowrap text-[clamp(1.75rem,7.5vw,3rem)] font-bold md:text-6xl lg:text-[clamp(2.5rem,4.3vw,3.5rem)]">
               <TypingAnimation texts={profile.typedTexts} className="text-gradient [&>*]:text-purple-400" typingSpeed={80} deletingSpeed={40} pauseDuration={3000} />
             </h1>
             <p className="mb-5 text-2xl text-purple-300 md:text-3xl">{profile.role}</p>
@@ -79,17 +79,7 @@ export function Hero() {
             <span className="absolute -bottom-1.5 left-1/2 h-2.5 w-2.5 -translate-x-1/2 rounded-full bg-cyan-300 shadow-[0_0_14px_#22d3ee]" />
           </div>
           <div className="absolute inset-16 rounded-full bg-gradient-to-br from-purple-500/30 via-violet-500/20 to-blue-500/30 blur-2xl animate-pulse-glow" />
-          <div className="animate-float-gentle relative">
-            <Image
-              src="/images/avatar.webp"
-              alt={`Portrait of ${profile.name}`}
-              width={433}
-              height={577}
-              priority
-              unoptimized
-              className="h-72 w-auto drop-shadow-[0_0_30px_rgba(168,85,247,0.35)] sm:h-80"
-            />
-          </div>
+          <DraggablePlanet />
         </div>
       </div>
 

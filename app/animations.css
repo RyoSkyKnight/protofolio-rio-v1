@@ -251,3 +251,63 @@
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Scroll flyers (components/background/scroll-flyers.tsx) */
+@keyframes flyer-flame {
+  0%, 100% { transform: translateX(-50%) scaleY(calc(0.85 * var(--boost, 1))) scaleX(1); opacity: 0.95; }
+  50% { transform: translateX(-50%) scaleY(calc(1.2 * var(--boost, 1))) scaleX(0.82); opacity: 1; }
+}
+@keyframes flyer-beam {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.95; }
+}
+@keyframes flyer-scan {
+  to { background-position: 0 -24px; }
+}
+@keyframes flyer-rim {
+  0%, 100% { opacity: 0.25; }
+  50% { opacity: 1; filter: drop-shadow(0 0 4px #fde047); }
+}
+.flyer-flame, .flyer-flame-wide {
+  translate: none;
+  transform-origin: top;
+  border-radius: 0 0 9999px 9999px;
+  animation: flyer-flame 0.16s ease-in-out infinite;
+}
+.flyer-flame {
+  background: linear-gradient(to bottom, #ffffff, #fde68a 30%, #fb923c 65%, rgb(168 85 247 / 0));
+  filter: blur(1px);
+}
+.flyer-flame-wide {
+  background: linear-gradient(to bottom, rgb(168 85 247 / 0.85), rgb(99 102 241 / 0.45) 50%, rgb(34 211 238 / 0));
+  filter: blur(7px);
+  animation-duration: 0.22s;
+}
+.flyer-beam {
+  clip-path: polygon(40% 0, 60% 0, 100% 100%, 0 100%);
+  background:
+    repeating-linear-gradient(to bottom, rgb(255 255 255 / 0.16) 0 2px, transparent 2px 12px),
+    linear-gradient(to bottom, rgb(103 232 249 / 0.7), rgb(168 85 247 / 0.22) 60%, rgb(103 232 249 / 0));
+  background-size: 100% 24px, 100% 100%;
+  animation: flyer-beam 0.9s ease-in-out infinite, flyer-scan 0.8s linear infinite;
+}
+.flyer-rim { animation: flyer-rim 1s ease-in-out infinite; }
+.flyer-comet {
+  background: linear-gradient(to right, rgb(103 232 249 / 0), rgb(192 132 252 / 0.55) 70%, rgb(255 255 255 / 0.95));
+  clip-path: polygon(0 50%, 100% 0, 100% 100%);
+  filter: drop-shadow(0 0 8px rgb(192 132 252 / 0.9));
+}
+.flyer-comet-head {
+  background: radial-gradient(circle, #fff 30%, #67e8f9 60%, transparent 72%);
+  box-shadow: 0 0 18px 6px rgb(103 232 249 / 0.8);
+}
+
+/* Launch interlude (components/sections/launch-interlude.tsx) */
+@keyframes launch-pop {
+  from { opacity: 0; transform: scale(0.82) translateY(8px); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+.launch-pop { animation: launch-pop 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .launch-pop { animation: none; }
+}
